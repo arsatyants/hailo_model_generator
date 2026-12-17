@@ -376,4 +376,4 @@ Hailo-8 integration and optimization December 2025.
 
 ## License
 
-Follow the parent project license terms.
+MIT. See [LICENSE](LICENSE). Third-party components keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
